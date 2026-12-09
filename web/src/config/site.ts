@@ -15,7 +15,7 @@ export const SITE = {
     showup: "0xbDBa88076a33a7d2574Ba6f3fd3a2CA9aD725738" as `0x${string}` | "",
     feeVault: "0x3d4DaAcBFD40793f0a632b81EFbD46291927cA71" as `0x${string}` | "",
     /** The $SHOWUP token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x99d70057Bd4Ce137f2eDB8Da18E76106eE415E0E" as `0x${string}` | "",
   },
   /** Block Showup was deployed at. */
   deployBlock: 21116324,
