@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    showup: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    showup: "0xbDBa88076a33a7d2574Ba6f3fd3a2CA9aD725738" as `0x${string}` | "",
+    feeVault: "0x3d4DaAcBFD40793f0a632b81EFbD46291927cA71" as `0x${string}` | "",
     /** The $SHOWUP token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Showup was deployed at. */
-  deployBlock: 0,
+  deployBlock: 21116324,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

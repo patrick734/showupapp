@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 21116324,
+  "owner": "0x3db51624AF8477D9Bf55Da243c26F5608BdB49df",
+  "treasury": "0x3db51624AF8477D9Bf55Da243c26F5608BdB49df",
+  "feeBps": 100,
+  "ShowupFeeVault": "0x3d4DaAcBFD40793f0a632b81EFbD46291927cA71",
+  "Showup": "0xbDBa88076a33a7d2574Ba6f3fd3a2CA9aD725738",
+  "token": ""
+}
