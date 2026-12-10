@@ -44,7 +44,7 @@
   .btn:hover:not(:disabled) { border-color: var(--color-muted); }
   .btn:disabled { opacity: 0.45; cursor: not-allowed; }
   .btn-gold { background: var(--color-gold); border-color: var(--color-gold); color: #1e1b4b; }
-  .btn-gold:hover:not(:disabled) { background: #a5b4fc; border-color: #f9a8d4; }
+  .btn-gold:hover:not(:disabled) { background: #a5b4fc; border-color: #a5b4fc; }
   .btn-gold:disabled { background: transparent; border-color: rgb(129 140 248 / 0.35); color: var(--color-gold); opacity: 0.7; }
   .btn-sea { border-color: rgb(52 211 153 / 0.6); color: var(--color-sea); }
   .no-scrollbar { scrollbar-width: none; }
